@@ -20,5 +20,6 @@ Laravel autoengine is built upon Laravel 5.7 please check the server requirement
 `php artisan migrate to create and populate database`
 
 ### For api
+***
 
 `php artisan passport:client --password to generate  Client ID and Client secret`
