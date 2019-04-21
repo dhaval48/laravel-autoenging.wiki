@@ -9,7 +9,7 @@ Laravel autoengine is built upon Laravel 5.7 please check the server requirement
 ### Installation
 ***
 
-`git clone https://github.com/bestmomo/laravel5-example.git projectname`
+`git clone https://github.com/dhaval48/laravel-autoenging.git projectname`
 
 `cd projectname`
 
