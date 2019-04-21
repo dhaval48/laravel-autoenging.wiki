@@ -4,7 +4,7 @@ Create Laravel, Vuejs and API CRUD without writing programming code. Laravel Aut
  
 Main features:
 
-Login
+Login<br />
 Reset password
 Forget Password
 Manage User
